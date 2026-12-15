@@ -27,7 +27,7 @@ YouTube وX مش مربوطين في Metricool لسه: https://app.metricool.com
 
 | # | المحتوى | Instagram + Facebook (توقيت الرياض) | TikTok |
 |---|---|---|---|
-| 1 | Reel A | 16/12 21:00 — id 469551541 | 16/12 18:00 — id 469553512 |
+| 1 | Reel A | **Published early at the owner's request: 15/12 17:44** — id 469567773 | 15/12 17:44 — id 469567851 |
 | 2 | Carousel | 17/12 21:00 — id 469552310 | — |
 | 3 | Reel FUSION | 18/12 20:00 — id 469552465 | 18/12 18:00 — id 469553727 |
 | 4 | Post FUSION | 19/12 21:00 — id 469552652 | — |
