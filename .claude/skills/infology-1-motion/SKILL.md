@@ -14,7 +14,7 @@ The reasoning behind the rules: these videos hold attention with *one clear move
 Whenever the video is for ZIGZAG (or the user says Zigzag / زيجزاج, or asks for "الهوية"), read `references/brand.md` **before** designing anything and apply it to every text and logo element:
 
 - **Fonts**: Montserrat ExtraBold (Latin headlines/CTA), Montserrat Medium (captions/body), Barlow Condensed Light with wide tracking (tagline-style labels), Cairo (Arabic). These are the guideline's *candidates*: say so in your hand-over, and swap them when the user confirms official fonts.
-- **Color**: brand blue **#015482** for highlight boxes, lines, arrows and CTA; white as the clean ground. Replaces the generic blue/red overlay accents in the style files.
+- **Color**: brand blue **#025383** for highlight boxes, lines, arrows and CTA; white as the clean ground. Replaces the generic blue/red overlay accents in the style files.
 - **Logo**: use the files in `assets/brand/` untouched (no redraw, retype, stretch, crop, effects); clear space ≥ the height of the Z. Never recreate the wordmark with a font.
 - **Ending**: every video closes with the logo, the live-text tagline **BUILT FOR MOTION.** and a CTA.
 
@@ -26,7 +26,7 @@ For non-ZIGZAG Infology videos, ignore this layer and use the style's own palett
 2. **Set the format**: 9:16 @ 30 fps for narrated/social (A, C, E); 16:9 @ 24 fps for cinematic fly-through (D); 16:9 @ 30 fps for map-route (B). Keep fps constant in a video.
 3. **Break the script into scenes → beats.** Scene = one background/setting (6–10 s in Style A). Beat = one new idea/element (2–3 s). Read `references/layers.md` for what enters on each beat.
 4. **Assign camera + transition per scene** using `references/camera-zoom.md` and `references/transitions.md`.
-5. **Apply the brand layer** (ZIGZAG): fonts, #015482 overlays, logo intro/watermark/end card per `references/brand.md`.
+5. **Apply the brand layer** (ZIGZAG): fonts, #025383 overlays, logo intro/watermark/end card per `references/brand.md`.
 6. **Output** in the format requested (storyboard table, timeline JSON, code, or generation prompts). Use `assets/motion_presets.json` for durations/easing so numbers stay consistent.
 7. **Self-check** against the checklist at the bottom.
 
@@ -76,4 +76,4 @@ The numbers come from frame-by-frame inspection and optical-flow estimates of th
 - [ ] Parallax layers have different speeds; foreground has shadow/blur.
 - [ ] Captions (A): uppercase, highlighted word follows voice, lower third, ≤ 2 lines.
 - [ ] No more than 3 simultaneous moving elements except during a transition.
-- [ ] ZIGZAG: fonts from `brand.md` (not defaults), overlays in #015482, logo untouched with clear space, end card with BUILT FOR MOTION. + CTA, and a note that fonts are guideline candidates.
+- [ ] ZIGZAG: fonts from `brand.md` (not defaults), overlays in #025383, logo untouched with clear space, end card with BUILT FOR MOTION. + CTA, and a note that fonts are guideline candidates.

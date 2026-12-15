@@ -35,7 +35,7 @@ SMALL = (REPO / "assets/fonts/brand/Cairo.ttf").as_uri()   # small text: chips, 
 ICON = (REPO / "assets/brand").as_uri()  # ZIGZAG: the original logo file only
 CHARF = REPO / "assets/character-flat/full"
 
-INK, VIOLET, HL, MONEY, PAPER, LAV, GREY, DEEP = "#015482", "#015482", "#015482", "#015482", "#FFFFFF", "#CCDDE6", "#015482", "#015482"  # ZIGZAG: blue + white only
+INK, VIOLET, HL, MONEY, PAPER, LAV, GREY, DEEP = "#025383", "#025383", "#025383", "#025383", "#FFFFFF", "#CCDDE6", "#025383", "#025383"  # ZIGZAG: blue + white only
 W, H, M = 1080, 1350, 64            # 6 columns x 138.67 + 5 gutters x 24 = 952 between the 64 px margins
 FOOT_BAND = 1290                    # content must end above it (social-design.md: zones)
 
@@ -109,7 +109,7 @@ def foot(text="اسحب ←", dark=False, style=""):
 
 def page(i, n, kind, body, badge):
     bg = {"cover": f"background:radial-gradient(circle at 70% 18%,{HL} 0%,{VIOLET} 38%,{DEEP} 100%)",
-          "dark": f"background:radial-gradient(circle at 50% 62%,#015482 0%,{INK} 70%)", "light": ""}[kind]
+          "dark": f"background:radial-gradient(circle at 50% 62%,#025383 0%,{INK} 70%)", "light": ""}[kind]
     txt = "" if kind == "light" else f"<style>body{{color:#fff}} .num{{color:{LAV}}} .y{{color:{HL}}} .eyebrow{{color:{HL}}}</style>"
     bd = (f'<div class="abs badge"><div><b>{t(badge.get("name"))}</b><small>{t(badge.get("handle"))}</small></div></div>'
           if badge else "")

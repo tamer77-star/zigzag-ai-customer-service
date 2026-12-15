@@ -33,7 +33,7 @@ Camera moves (push-in, pan) apply to layers 1–5 together, with parallax factor
 - Titles/key numbers (if needed): fade + 20 px rise, 0.5 s ease-out; hold ≥ 1.5 s; one title at a time.
 
 ## Captions (burned-in, Style A) <a id="captions"></a>
-- **ZIGZAG videos**: font, weight and highlight color come from `brand.md` (Montserrat Medium/ExtraBold, Cairo for Arabic, highlight #015482 with white text), overriding the generic values below. Captions and the logo never overlap.
+- **ZIGZAG videos**: font, weight and highlight color come from `brand.md` (Montserrat Medium/ExtraBold, Cairo for Arabic, highlight #025383 with white text), overriding the generic values below. Captions and the logo never overlap.
 - Position: horizontally centered, vertical center ≈ 78 % of height. Max width ≈ 85 %.
 - Font: heavy sans, uppercase, 34–40 px at 720 wide; white with dark shadow/outline.
 - **Word highlight**: rounded rectangle (#2F6FDE, radius 4 px, padding 4 px horizontal) behind the currently spoken word. It *snaps* (no tween, or ≤ 0.05 s) from word to word. Highlight lasts the word's spoken duration (≈ 0.3–0.5 s).

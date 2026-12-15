@@ -74,27 +74,27 @@ CSS = """
 """
 
 BRAND = r"""
-/* ZIGZAG BAGS brand layer: #015482 + white only, Cairo / Montserrat, no glows (Brand Memory & Style Guide v1.0) */
+/* ZIGZAG BAGS brand layer: #025383 + white only, Cairo / Montserrat, no glows (Brand Memory & Style Guide v1.0) */
 @font-face{font-family:House;src:url('file:///home/user/maghraby995-maker/creator-video-studio/assets/fonts/brand/Cairo.ttf');font-weight:200 1000;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+0660-0669}
 @font-face{font-family:House;src:url('file:///home/user/maghraby995-maker/creator-video-studio/assets/fonts/brand/Montserrat.ttf');font-weight:100 900;unicode-range:U+0000-05FF,U+2000-206F}
-:root{--violet:#015482;--lav:#015482;--hl:#015482;--money:#015482;--ink:#015482}
-body{color:#015482;font-weight:700}
+:root{--violet:#025383;--lav:#025383;--hl:#025383;--money:#025383;--ink:#025383}
+body{color:#025383;font-weight:700}
 .stage{background:#FFFFFF}
 .leak{display:none}
-.sgrid{position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(1,84,130,.045) 0 3px,transparent 3px 72px)}
-.big,.ttl{text-shadow:none;color:#015482}
-.big .y,.ttl .y{color:#FFFFFF;background:#015482;padding:0 20px 8px;border-radius:14px}
-.klab{color:#015482;opacity:.7;font-weight:600}
-.sub,.foot,.csb{color:#015482;font-weight:500}
-.foot .y{color:#FFFFFF;background:#015482;padding:0 12px 4px;border-radius:10px}
-.gpill{background:#015482;color:#FFFFFF;box-shadow:none;font-family:House}
-.chip2{background:#FFFFFF;border:3px solid #015482;color:#015482;box-shadow:none}
-.card,.row{background:#FFFFFF;border:3px solid rgba(1,84,130,.22);color:#015482;box-shadow:none}
-.card.me,.row.hot{border-color:#015482;background:#015482;color:#FFFFFF;box-shadow:none}
+.sgrid{position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(2,83,131,.045) 0 3px,transparent 3px 72px)}
+.big,.ttl{text-shadow:none;color:#025383}
+.big .y,.ttl .y{color:#FFFFFF;background:#025383;padding:0 20px 8px;border-radius:14px}
+.klab{color:#025383;opacity:.7;font-weight:600}
+.sub,.foot,.csb{color:#025383;font-weight:500}
+.foot .y{color:#FFFFFF;background:#025383;padding:0 12px 4px;border-radius:10px}
+.gpill{background:#025383;color:#FFFFFF;box-shadow:none;font-family:House}
+.chip2{background:#FFFFFF;border:3px solid #025383;color:#025383;box-shadow:none}
+.card,.row{background:#FFFFFF;border:3px solid rgba(2,83,131,.22);color:#025383;box-shadow:none}
+.card.me,.row.hot{border-color:#025383;background:#025383;color:#FFFFFF;box-shadow:none}
 .card.me .csb,.card.me .who,.row.hot .num{color:#FFFFFF}
-.who,.who.me,.who.cl{color:#015482;font-weight:600}
-.num{color:#015482}
-.handle{color:#015482}
+.who,.who.me,.who.cl{color:#025383;font-weight:600}
+.num{color:#025383}
+.handle{color:#025383}
 @font-face{font-family:'ZZL';src:url('file:///home/user/maghraby995-maker/creator-video-studio/assets/fonts/brand/Montserrat.ttf') format('truetype');font-weight:100 900}
 @font-face{font-family:'ZZA';src:url('file:///home/user/maghraby995-maker/creator-video-studio/assets/fonts/brand/Cairo.ttf') format('truetype');font-weight:200 1000}
 body,body *{font-family:'ZZL','ZZA',sans-serif !important}
@@ -103,7 +103,7 @@ body,body *{font-family:'ZZL','ZZA',sans-serif !important}
 .pimg{max-height:1040px;max-width:900px;object-fit:contain;animation:pin .5s cubic-bezier(.2,.9,.25,1.15) var(--d) both,push var(--len) linear var(--d) both}
 @keyframes pin{from{opacity:0;transform:translateY(60px) scale(.92)}to{opacity:1}}
 @keyframes push{from{scale:1}to{scale:1.06}}
-.pname{font-family:'ZM';font-weight:800;font-size:118px;line-height:1;direction:ltr;text-align:right;letter-spacing:2px;color:#015482;animation:pin .45s cubic-bezier(.2,.9,.25,1.15) var(--d) both}
+.pname{font-family:'ZM';font-weight:800;font-size:118px;line-height:1;direction:ltr;text-align:right;letter-spacing:2px;color:#025383;animation:pin .45s cubic-bezier(.2,.9,.25,1.15) var(--d) both}
 @font-face{font-family:'ZM';src:url('file:///home/user/maghraby995-maker/creator-video-studio/assets/fonts/brand/Montserrat.ttf');font-weight:100 900}
 """
 
