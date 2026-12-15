@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "source": "Measured/estimated from 5 reference videos; rounded defaults",
+  "formats": {
+    "A": {"w": 720, "h": 1280, "fps": 30, "scene_s": 9, "beat_s": [2, 3]},
+    "B": {"w": 1280, "h": 720, "fps": 30, "scene_s": 10, "beat_s": [10, 10]},
+    "C": {"w": 720, "h": 1280, "fps": 30, "shot_s": [2.4, 5]},
+    "D": {"w": 1280, "h": 720, "fps": 24, "scene_s": 15},
+    "E": {"w": 720, "h": 1280, "fps": 30, "scene_s": 8}
+  },
+  "colors": {
+    "parchment": "#D9C49A",
+    "sepia": "#8A6A3B",
+    "map_teal": "#8FB3A8",
+    "ink": "#2B2623",
+    "accent_red": "#C8322B",
+    "caption_highlight": "#2F6FDE",
+    "caption_text": "#FFFFFF"
+  },
+  "brand": {
+    "name": "ZIGZAG",
+    "source": "ZIGZAG BAGS Brand Identity Guidelines 2026 v1.2",
+    "status": "fonts are guideline candidates, pending approval; blue verified",
+    "colors": {"brand_blue": "#025383", "white": "#FFFFFF", "provisional_dark": "#0B1F2D"},
+    "fonts": {
+      "latin_headline": {"family": "Montserrat", "weight": 800, "case": "upper"},
+      "latin_body": {"family": "Montserrat", "weight": 500},
+      "tagline_label": {"family": "Barlow Condensed", "weight": 300, "case": "upper", "tracking_em": 0.4},
+      "arabic_headline": {"family": "Cairo", "weight": 800},
+      "arabic_body": {"family": "Cairo", "weight": 600}
+    },
+    "caption": {"highlight": "#025383", "highlight_text": "#FFFFFF"},
+    "logo": {
+      "master": "assets/brand/zigzag-logo-master.png",
+      "transparent": "assets/brand/zigzag-logo-transparent.png",
+      "transparent_tight": "assets/brand/zigzag-logo-transparent-tight.png",
+      "clear_space": "height of the Z symbol",
+      "watermark": {"width_pct": [18, 22], "opacity": [0.6, 0.7], "corner": "top"},
+      "end_card": {"width_pct": [55, 65], "tagline": "BUILT FOR MOTION.", "sequence_s": [0.6, 0.3, 0.3, 2.0]}
+    },
+    "transition": {"diagonal_wipe": {"angle": 45, "dur": [0.4, 0.6], "color": "#025383"}}
+  },
+  "easing": {
+    "out_cubic": [0.33, 1, 0.68, 1],
+    "out_back": [0.34, 1.56, 0.64, 1],
+    "out_expo": [0.16, 1, 0.3, 1],
+    "in_cubic": [0.32, 0, 0.67, 0],
+    "in_out": [0.65, 0, 0.35, 1]
+  },
+  "entrances": {
+    "drop_in": {"dur": 0.6, "easing": "out_back", "from": {"y": "-30%", "rot": -8}, "overshoot": 0.04},
+    "slide_in": {"dur": 0.45, "easing": "out_cubic", "from": {"x": "20%", "rot": 3}},
+    "scale_pop": {"dur": 0.45, "easing": "out_back", "from": {"scale": 0.85, "opacity": 0}},
+    "stamp_slam": {"dur": 0.15, "easing": "out_expo", "from": {"scale": 1.4, "opacity": 0}, "shake_px": 1, "shake_dur": 0.1},
+    "line_draw": {"dur": 0.8, "easing": "in_out", "stagger": 0.12},
+    "arrow_converge": {"dur": 0.6, "easing": "out_cubic", "pulse": {"amp": 0.04, "period": 1.2}},
+    "glow_in": {"dur": 0.5, "easing": "out_cubic", "opacity_to": 0.6}
+  },
+  "exits": {"slide_out": {"dur": 0.3, "easing": "in_cubic"}, "fade_out": {"dur": 0.25}},
+  "camera": {
+    "slow_push_per_s": {"A": 0.02, "B": 0.02, "E": 0.035},
+    "punch_in": {"scale": [1.5, 2.2], "dur": [0.8, 1.5], "easing": "out_expo"},
+    "dolly_per_5s": {"C": [1.1, 1.4]},
+    "pull_out_reveal": {"scale": [0.6, 0.8], "dur": [1.5, 2.5], "easing": "in_out"},
+    "tracking_pan_pct_width_per_s": 5,
+    "fpv_scale_per_5s": [5.3, 4.0, 2.7],
+    "parallax_factors": {"bg": 1.0, "mid": 1.2, "fg": 1.5}
+  },
+  "captions": {
+    "y_center_pct": 78,
+    "max_width_pct": 85,
+    "font_px_at_720w": 36,
+    "case": "upper",
+    "words_per_chunk": [3, 6],
+    "highlight_word_s": [0.3, 0.5],
+    "max_lines": 2
+  },
+  "transitions": {
+    "slide_over": {"dur": 0.6, "easing": "out_cubic"},
+    "jigsaw": {"dur": 0.8, "easing": "out_cubic"},
+    "whip_blur": {"dur": 0.5, "blur_px": [20, 40]},
+    "hard_cut": {"dur": 0},
+    "max_same_in_a_row": 2
+  }
+}
