@@ -26,4 +26,4 @@ Copied to `C:\media\ZIGZAG-MEDIA\2026-12-15\` on 2026-12-15; removed from GitHub
 | ZIGZAG_IG_REEL_FUSION_AR_1080x1920_v02_MUSIC.mp4 | Reel + music | BUILT FOR MOTION | SCHEDULED (Metricool, replaces v01) |
 | ZIGZAG_IG_REEL_LINEUP_AR_1080x1920_v02_MUSIC.mp4 | Reel + music | BUILT FOR MOTION | SCHEDULED (Metricool, replaces v01) |
 | ../brand/02_MUSIC/ZIGZAG_MUSIC_built-for-motion_118bpm_20s_v01.mp3 | Music, 20 s, ElevenLabs Music v2.5 (generated 15/12, free plan) | brand | REVIEW — check licence before publishing |
-| ZIGZAG_IG_REEL_DUAL-CROSS_AR_1080x1920_v01_REVIEW.mp4 | Reel 19.4 s, infology-1-motion + brand layer, music | DUAL CROSS | REVIEW |
+| ZIGZAG_IG_REEL_DUAL-CROSS_AR_1080x1920_v01_REVIEW.mp4 | Reel 19.4 s, infology-1-motion + brand layer, music | DUAL CROSS | PUBLISHED 15/12 19:48 (Riyadh): IG https://www.instagram.com/reel/Dg-fqoSSCFI/ · FB https://facebook.com/reel/1505068878491286 · TikTok https://www.tiktok.com/@royalvault4/video/7719573590361902337 |
