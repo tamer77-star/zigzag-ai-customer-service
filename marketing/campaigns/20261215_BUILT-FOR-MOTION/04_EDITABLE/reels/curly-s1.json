@@ -1,0 +1,32 @@
+{"end": 14.6, "watermark": [0, 11.2, 1.0], "wipes": [],
+ "scenes": [
+  {"start": 0, "end": 2.3, "bg": "#015482", "push": [1, 1.05], "els": [
+    {"t": "img", "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/curly.png", "style": "left:240px;top:300px;width:600px;height:880px", "in": 0, "move": "slam", "dur": 0.35},
+    {"t": "txt", "cls": "ar h1", "html": "<bdi>599</bdi> جنيه", "style": "right:70px;top:1180px;background:#fff;color:#015482;padding:4px 36px 20px;border-radius:18px", "base": "rotate(-6deg)", "in": 0.35, "move": "slam", "dur": 0.3},
+    {"t": "txt", "cls": "name", "html": "CURLY", "style": "left:84px;top:1450px;color:#fff", "in": 0.8, "move": "whip", "dur": 0.4}]},
+  {"start": 2.3, "end": 4.0, "push": [1.0, 1.06], "els": [
+    {"t": "img", "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/curly-back.png", "style": "left:250px;top:280px;width:580px;height:830px", "in": 0, "move": "whip", "dur": 0.35},
+    {"t": "txt", "cls": "ar h2", "html": "جيب خلفي", "style": "right:84px;top:1190px", "in": 0.3, "move": "up"},
+    {"t": "txt", "cls": "sub", "html": "بعرض الشنطة كلها", "style": "right:84px;top:1330px", "in": 0.7, "move": "up"}]},
+  {"start": 4.0, "end": 5.7, "bg": "#015482", "push": [1.0, 1.06], "els": [
+    {"t": "img", "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/curly.png", "style": "left:240px;top:280px;width:600px;height:880px", "in": 0, "move": "whip", "dur": 0.35},
+    {"t": "txt", "cls": "ar h2", "html": "٢ جيب جانبي", "style": "right:84px;top:1190px;color:#fff", "in": 0.3, "move": "up"},
+    {"t": "txt", "cls": "sub", "html": "لزجاجة المية والشمسية", "style": "right:84px;top:1330px;color:#fff", "in": 0.7, "move": "up"}]},
+  {"start": 5.7, "end": 7.4, "push": [1.0, 1.06], "els": [
+    {"t": "img", "src": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/curly_image.jpg", "style": "left:100px;top:200px;width:880px;height:960px", "in": 0, "move": "fade", "dur": 0.15},
+    {"t": "txt", "cls": "ar h2", "html": "قماش أكسفورد", "style": "right:84px;top:1200px", "in": 0.25, "move": "up"},
+    {"t": "txt", "cls": "sub", "html": "مقاوم للمية", "style": "right:84px;top:1340px", "in": 0.65, "move": "up"}]},
+  {"start": 7.4, "end": 9.1, "bg": "#015482", "push": [1, 1.04], "els": [
+    {"t": "txt", "cls": "name", "html": "7", "style": "left:0;width:1080px;text-align:center;top:560px;font-size:420px;line-height:1;color:#fff", "in": 0.05, "move": "slam", "dur": 0.3},
+    {"t": "txt", "cls": "ar h1", "html": "ألوان", "style": "left:0;width:1080px;text-align:center;top:1000px;color:#fff", "in": 0.4, "move": "up"},
+    {"t": "txt", "cls": "sub", "html": "اختار لونك", "style": "left:0;width:1080px;text-align:center;top:1200px;color:#fff", "in": 0.85, "move": "fade", "dur": 0.3}]},
+  {"start": 9.1, "end": 11.2, "push": [1, 1.04], "els": [
+    {"t": "img", "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/curly.png", "style": "left:330px;top:260px;width:420px;height:620px", "in": 0, "move": "pop"},
+    {"t": "txt", "cls": "name", "html": "CURLY", "style": "left:0;width:1080px;text-align:center;top:930px", "in": 0.2, "move": "up"},
+    {"t": "txt", "cls": "ar h1 box", "html": "<bdi>599</bdi> جنيه", "style": "left:50%;top:1090px", "base": "translateX(-50%)", "in": 0.45, "move": "slam", "dur": 0.3},
+    {"t": "txt", "cls": "sub", "html": "الدفع عند الاستلام أو أونلاين", "style": "left:0;width:1080px;text-align:center;top:1330px", "in": 0.9, "move": "up"}]},
+  {"start": 11.2, "end": 14.6, "push": [1, 1], "els": [
+    {"t": "img", "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/logo_tight.png", "style": "left:216px;top:600px;width:648px", "in": 0.15, "move": "settle", "dur": 0.6},
+    {"t": "txt", "cls": "tag", "html": "BUILT FOR MOTION.", "style": "left:0;width:1080px;text-align:center;top:1090px", "in": 1.05, "move": "fade", "dur": 0.3},
+    {"t": "txt", "html": "<span class='cta' style='font-size:54px'>اطلب على واتساب <bdi>01112407111</bdi></span>", "style": "left:0;width:1080px;text-align:center;top:1230px;direction:rtl", "in": 1.35, "move": "up", "dur": 0.4}]}
+ ]}

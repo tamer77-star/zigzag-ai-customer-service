@@ -82,3 +82,23 @@ zigzag-bags.com | BUILT FOR MOTION.
 #ZIGZAGBAGS #FUSION #BuiltForMotion
 
 > مواصفات FUSION منقولة من صفحة المنتج على الموقع الرسمي؛ محتاجة تأكيد المالك قبل النشر.
+
+---
+
+## Reel — CURLY (style 1, fast product motion)
+**ملف:** `ZIGZAG_IG_REEL_CURLY_S1_AR_1080x1920_v01_REVIEW.mp4` — السعر من الموقع يوم 15/12: 599 جنيه.
+
+**Instagram / Facebook**
+CURLY بـ 599 جنيه بس 🎒🔥
+✔️ جيب خلفي بعرض الشنطة كلها
+✔️ 2 جيب جانبي لزجاجة المية والشمسية
+✔️ قماش أكسفورد مقاوم للمية
+🎨 7 ألوان، اختار لونك
+💵 الدفع عند الاستلام أو أونلاين
+اطلب على واتساب 01112407111 أو من zigzag-bags.com
+BUILT FOR MOTION.
+
+#ZIGZAGBAGS #CURLY #BuiltForMotion #شنط_ظهر #شنطة_جامعة
+
+**TikTok** (عنوان: CURLY | ZIGZAG BAGS)
+CURLY بـ 599 جنيه 🎒 جيب خلفي بعرض الشنطة، جيبين جانب، و7 ألوان. اطلب على واتساب 01112407111 #ZIGZAGBAGS #CURLY #شنط

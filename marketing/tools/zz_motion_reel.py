@@ -44,7 +44,7 @@ body{{font-family:ZL,ZA,sans-serif;color:{BLUE}}}
 .img{{object-fit:contain}}
 .wipe{{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background:{BLUE};transform-origin:50% 50%;
   box-shadow:0 0 0 14px #fff;visibility:hidden}}
-.wm{{position:absolute;left:84px;top:170px;width:216px;opacity:0}}
+.wm{{position:absolute;left:84px;top:170px;width:240px;opacity:0;background:#fff;padding:12px 16px;border-radius:16px}}  /* logo on a white plate: allowed on any ground */
 .cta{{font-family:ZA,ZL;font-weight:800;font-size:66px;background:{BLUE};color:#fff;border-radius:60px;padding:16px 64px 28px;direction:rtl}}
 """
     body = []
@@ -59,7 +59,8 @@ body{{font-family:ZL,ZA,sans-serif;color:{BLUE}}}
             else:
                 els.append(f'<div id="e{i}_{j}" class="el {e.get("cls", "")}" style="{st}">{e["html"]}</div>')
         tex = '<div class="tex"></div>' if sc.get("texture") else ""
-        body.append(f'<div class="sc" id="s{i}"><div class="cam" id="c{i}">{tex}{"".join(els)}</div></div>')
+        bg = f'background:{sc["bg"]};' if sc.get("bg") else ""
+        body.append(f'<div class="sc" id="s{i}" style="{bg}"><div class="cam" id="c{i}">{tex}{"".join(els)}</div></div>')
     wm = (STUDIO / "brand/logo_tight.png").as_uri()
     body.append(f'<img class="wm" id="wm" src="{wm}">')
     body.append('<div class="wipe" id="wp"></div>')
@@ -76,9 +77,11 @@ function anim(el,e,t){
   else if(m==='right'){tr=`translateX(${(1-ease)*-90}px)`;}
   else if(m==='fade'){o=E.oc(k);}
   else if(m==='settle'){const s=0.94+0.06*E.oc(k); tr=`scale(${s})`; o=E.oc(k);}
+  else if(m==='slam'){const q=E.oc(k); tr=`scale(${1.4-0.4*q})`; o=k>0?1:0;}
+  else if(m==='whip'){const q=E.oc(k); tr=`translateX(${(1-q)*700}px)`; el.style.filter=`blur(${(1-q)*30}px)`;}
   else if(m==='draw'){el.style.transform=`scaleX(${E.io(k)})`; el.style.opacity=k>0?1:0; return;}
   if(e.out!=null){const q=cl((t-e.out)/0.3); o*=1-E.ic(q); tr+=` translateY(${-40*E.ic(q)}px)`;}
-  el.style.opacity=o; el.style.transform=(e.base||'')+' '+tr;
+  el.style.opacity=o; el.style.transform=(e.base||'')+' '+tr; if(m!=='whip') el.style.filter='';
 }
 window.seek=(t)=>{
   SPEC.scenes.forEach((sc,i)=>{
@@ -92,7 +95,7 @@ window.seek=(t)=>{
   if(w){const k=E.io((t-w.at)/w.dur); const d=-2400+4800*k; wp.style.visibility='visible';
     wp.style.transform=`rotate(-45deg) translateX(${d}px)`;} else wp.style.visibility='hidden';
   const wm=SPEC.watermark, el=document.getElementById('wm');
-  el.style.opacity=(t>=wm[0]&&t<wm[1])?0.65:0;
+  el.style.opacity=(t>=wm[0]&&t<wm[1])?(wm[2]??0.65):0;
 };
 """
     return f"<!doctype html><html><head><meta charset='utf-8'><style>{css}</style></head><body>{''.join(body)}<script>{js}</script></body></html>"
