@@ -29,10 +29,12 @@ YouTube وX مش مربوطين في Metricool لسه: https://app.metricool.com
 |---|---|---|---|
 | 1 | Reel A | **Published early at the owner's request: 15/12 17:44** — id 469567773 | 15/12 17:44 — id 469567851 |
 | 2 | Carousel | 17/12 21:00 — id 469552310 | — |
-| 3 | Reel FUSION | 18/12 20:00 — id 469552465 | 18/12 18:00 — id 469553727 |
+| 3 | Reel FUSION **v02 music** | 18/12 20:00 — id 469720318 | 18/12 18:00 — id 469720384 |
 | 4 | Post FUSION | 19/12 21:00 — id 469552652 | — |
-| 5 | Reel Lineup | 20/12 19:00 — id 469552845 | 20/12 18:00 — id 469553866 |
-| 6 | Reel B | 21/12 20:00 — id 469553043 | 21/12 18:00 — id 469553977 |
+| 5 | Reel Lineup **v02 music** | 20/12 19:00 — id 469720456 | 20/12 18:00 — id 469720500 |
+| 6 | Reel B **v02 music** | 21/12 20:00 — id 469720735 | 21/12 18:00 — id 469720806 |
 
 Metricool keeps its own copy of every file (static.metricool.com), so removing them from GitHub does not affect publishing.
 Calendar: https://app.metricool.com/planner/calendar?blogId=6673007
+
+15/12 19:07: the three remaining reels were swapped for their music versions (v02) at the owner's request. Reel A stays as published, without music; Wednesday 16/12 has no BUILT FOR MOTION post.
