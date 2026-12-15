@@ -1,0 +1,9 @@
+{"slides": [
+  {"kind": "title", "at": 0.0, "pill": "ZIGZAG BAGS", "title": "خليك [y]في الحركة[/y]", "sub": "شنطة ظهر رياضية لكل يومك"},
+  {"kind": "product", "at": 2.6, "label": "Sports Backpack", "img": "../../../brand/01_PRODUCT_SOURCE/photos/fusion_image.jpg", "name": "FUSION", "sub": "تصميم رياضي ولوجو ZigZag جرافيك مميز"},
+  {"kind": "product", "at": 6.0, "label": "مريحة طول اليوم", "img": "../../../brand/01_PRODUCT_SOURCE/photos/fusion_hover.jpg", "name": "FUSION", "sub": "شيّالات مبطّنة وقابلة للتعديل"},
+  {"kind": "steps", "at": 9.2, "label": "من مواصفات الموقع", "title": "كل حاجة [y]في مكانها[/y]",
+   "steps": ["جيب أمامي بسوستة", "جيبين على الجنب", "قماش أكسفورد شبه مقاوم للمياه", "44 × 31 × 21 سم"], "hot": 3,
+   "foot": "للرياضة، الجامعة، الشغل والسفر"},
+  {"kind": "title", "at": 13.6, "pill": "BUILT FOR MOTION.", "title": "اطلبها من [y]الموقع[/y]", "chips": ["zigzag-bags.com"]}],
+ "end": 16.4}

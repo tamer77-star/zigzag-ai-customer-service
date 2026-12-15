@@ -1,0 +1,7 @@
+{"out": "projects/zigzag-carousel-01",
+ "slides": [
+  {"type": "cover", "eyebrow": "ZIGZAG BAGS", "head": "مش مجرد شنطة", "hl": "رفيقك في كل يوم", "line": "اسحب واختار شنطة مشوارك", "size": 120, "line_top": 830, "icon": ""},
+  {"type": "point", "eyebrow": "الصبح", "head": "رايح الجامعة؟", "line": "يومك كله [m]معاك[/m] من أول محاضرة", "icon": "urban-classic", "icon_size": 420, "chips": ["URBAN CLASSIC", "جامعة"]},
+  {"type": "point", "eyebrow": "الضهر", "head": "مشوار الشغل", "line": "شكل [m]عملي[/m] وانت رايح وجاي", "icon": "curly", "icon_size": 420, "chips": ["CURLY", "شغل"]},
+  {"type": "point", "eyebrow": "الويكند", "head": "سفر وجيم", "line": "[m]شنطتك لكل مشوار[/m]", "icon": "editor", "icon_size": 420, "chips": ["EDITOR", "سفر"]},
+  {"type": "ledger", "eyebrow": "BUILT FOR MOTION.", "head": "اختار شنطتك", "line": "جاهزة ليومك… وجاهزة للي جاي", "points": ["URBAN CLASSIC — للجامعة", "CURLY — للشغل", "EDITOR — للسفر والجيم"], "icon": "logo", "foot": "zigzag-bags.com"}]}

@@ -1,0 +1,6 @@
+{"slides": [
+  {"kind": "title", "at": 0.0, "pill": "سؤال سريع", "title": "يومك [y]فين[/y] النهارده؟", "sub": "جامعة؟ شغل؟ ولا خروجة؟"},
+  {"kind": "steps", "at": 3.0, "label": "اختار مشوارك", "title": "شنطتك [y]لكل مشوار[/y]",
+   "steps": ["الجامعة", "الشغل", "المواصلات", "الويكند"], "hot": 3, "foot": "ZIGZAG BAGS"},
+  {"kind": "title", "at": 7.0, "pill": "BUILT FOR MOTION.", "title": "[y]جاهزة[/y] للي جاي", "sub": "Ready for the day. Ready for what comes next.", "chips": ["zigzag-bags.com"]}],
+ "end": 10.6}
