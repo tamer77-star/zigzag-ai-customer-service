@@ -3,11 +3,15 @@
 Every file Claude produces goes in `marketing/media/<YYYY-MM-DD>/`, one folder per day, and gets one line here.
 Status: REVIEW = waiting for the owner · APPROVED · SCHEDULED (Metricool) · PUBLISHED.
 
-To copy everything into `C:\media` on Windows (PowerShell, once):
-`git clone -b claude/vibrant-bell-dmqyku https://github.com/tamer77-star/zigzag-ai-customer-service.git C:\media\zigzag`
-and later, to get each new day: `git -C C:\media\zigzag pull`
+Daily routine (owner's PC, PowerShell):
+1. `git -C C:\media\zigzag-studio pull`
+2. `Copy-Item C:\media\zigzag-studio\marketing\media\* C:\media\ZIGZAG-MEDIA\ -Recurse -Force`
+3. Tell Claude «نسختها»: Claude then removes that day's files from GitHub (this log stays).
+Metricool keeps its own copy of anything already scheduled.
 
 ## 2026-12-15
+
+Copied to `C:\media\ZIGZAG-MEDIA\2026-12-15\` on 2026-12-15; removed from GitHub the same day.
 
 | File | Type | Campaign | Status |
 |---|---|---|---|
