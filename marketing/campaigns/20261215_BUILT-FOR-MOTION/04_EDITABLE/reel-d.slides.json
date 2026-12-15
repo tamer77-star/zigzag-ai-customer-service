@@ -1,9 +1,9 @@
 {"slides": [
   {"kind": "title", "at": 0.0, "pill": "ZIGZAG BAGS", "title": "شنطة [y]لكل مشوار[/y]", "sub": "اختار موديلك"},
-  {"kind": "product", "at": 2.4, "label": "شنطة ظهر", "img": "../../../brand/01_PRODUCT_SOURCE/photos/sprint_image.jpg", "name": "SPRINT"},
-  {"kind": "product", "at": 4.4, "label": "للسفر والجيم", "img": "../../../brand/01_PRODUCT_SOURCE/photos/editor_image.jpg", "name": "EDITOR"},
-  {"kind": "product", "at": 6.4, "label": "للجامعة والشغل", "img": "../../../brand/01_PRODUCT_SOURCE/photos/curly_image.jpg", "name": "CURLY"},
-  {"kind": "product", "at": 8.4, "label": "للجامعة والشغل", "img": "../../../brand/01_PRODUCT_SOURCE/photos/urban-classic_hover.jpg", "name": "URBAN CLASSIC"},
-  {"kind": "product", "at": 10.4, "label": "شنطة وسط / كروس", "img": "../../../brand/01_PRODUCT_SOURCE/photos/dual-cross_image.jpg", "name": "DUAL CROSS"},
+  {"kind": "product", "at": 2.4, "label": "شنطة ظهر", "img": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/sprint.png", "name": "SPRINT"},
+  {"kind": "product", "at": 4.4, "label": "للسفر والجيم", "img": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/editor_image.jpg", "name": "EDITOR"},
+  {"kind": "product", "at": 6.4, "label": "للجامعة والشغل", "img": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/curly_image.jpg", "name": "CURLY"},
+  {"kind": "product", "at": 8.4, "label": "للجامعة والشغل", "img": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/urban-classic_hover.jpg", "name": "URBAN CLASSIC"},
+  {"kind": "product", "at": 10.4, "label": "شنطة وسط / كروس", "img": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/dual-cross_image.jpg", "name": "DUAL CROSS"},
   {"kind": "title", "at": 12.4, "pill": "BUILT FOR MOTION.", "title": "شوف [y]كل الموديلات[/y]", "chips": ["zigzag-bags.com"]}],
  "end": 15.0}

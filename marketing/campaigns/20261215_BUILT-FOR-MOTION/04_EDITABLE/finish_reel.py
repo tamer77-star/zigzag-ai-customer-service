@@ -40,7 +40,7 @@ def main():
         ms = int(t * 1000)
         f.append(f"[{i + 3}:a]volume={db}dB,adelay={ms}|{ms}[e{i}]")
     f.append("[bed]" + "".join(f"[e{i}]" for i in range(len(ev))) +
-             f"amix=inputs={len(ev) + 1}:normalize=0,alimiter=limit=0.5,atrim=0:{total:.3f}[a]")
+             f"amix=inputs={len(ev) + 1}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,atrim=0:{total:.3f}[a]")
     args += ["-filter_complex", ";".join(f), "-map", "[v]", "-map", "[a]", "-r", "30", "-c:v", "libx264", "-crf", "18",
              "-preset", "slow", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{total:.3f}", str(out)]
     subprocess.run(args, check=True)
