@@ -22,3 +22,17 @@ YouTube وX مش مربوطين في Metricool لسه: https://app.metricool.com
 1. موافقة على كل بوست (أو «موافق على الكل»).
 2. تأكيد مواصفات FUSION المكتوبة (من صفحة الموقع).
 3. هل التيك توك ينزل بالكابشن نفسه؟ وهل تحب نعلن إن المحتوى معمول بأدوات AI؟ (التصميم والمونتاج آلي، لكن الصور حقيقية.)
+
+## الحالة: اتجدول (15/12/2026) بعد موافقة المالك «موافق على الكل»
+
+| # | المحتوى | Instagram + Facebook (توقيت الرياض) | TikTok |
+|---|---|---|---|
+| 1 | Reel A | 16/12 21:00 — id 469551541 | 16/12 18:00 — id 469553512 |
+| 2 | Carousel | 17/12 21:00 — id 469552310 | — |
+| 3 | Reel FUSION | 18/12 20:00 — id 469552465 | 18/12 18:00 — id 469553727 |
+| 4 | Post FUSION | 19/12 21:00 — id 469552652 | — |
+| 5 | Reel Lineup | 20/12 19:00 — id 469552845 | 20/12 18:00 — id 469553866 |
+| 6 | Reel B | 21/12 20:00 — id 469553043 | 21/12 18:00 — id 469553977 |
+
+Metricool keeps its own copy of every file (static.metricool.com), so removing them from GitHub does not affect publishing.
+Calendar: https://app.metricool.com/planner/calendar?blogId=6673007
