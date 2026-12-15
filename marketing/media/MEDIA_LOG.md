@@ -6,7 +6,7 @@ Status: REVIEW = waiting for the owner · APPROVED · SCHEDULED (Metricool) · P
 Daily routine (owner's PC, PowerShell):
 1. `git -C C:\media\zigzag-studio pull`
 2. `Copy-Item C:\media\zigzag-studio\marketing\media\* C:\media\ZIGZAG-MEDIA\ -Recurse -Force`
-3. Tell Claude «نسختها»: Claude then removes that day's files from GitHub (this log stays).
+3. Files stay on GitHub (owner decision, 15/12/2026): the repository is public and is the source for Metricool.
 Metricool keeps its own copy of anything already scheduled.
 
 ## 2026-12-15
