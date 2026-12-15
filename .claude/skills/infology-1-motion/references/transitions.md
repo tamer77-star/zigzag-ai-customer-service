@@ -44,7 +44,7 @@ No transitions. If you need to chain two such shots, use a hard cut on a matchin
 ## 45° diagonal wipe (ZIGZAG brand transition) <a id="diag"></a>
 A panel with a 45° leading edge (echoing the diagonal cuts of the Z symbol) sweeps across the frame and reveals the next scene or the logo.
 - 0.4–0.6 s, ease-in-out; direction bottom-left → top-right (forward momentum), edge angle exactly 45°.
-- Wipe panel is brand blue **#025383** (optionally followed by a thin white strip 8–12 px trailing it); the new scene is revealed behind it.
+- Wipe panel is brand blue **#015482** (optionally followed by a thin white strip 8–12 px trailing it); the new scene is revealed behind it.
 - Use for: product-feature changes, intro/outro to the logo, chapter changes in brand videos. Combine with quick cuts (≥ 1 s per shot) and controlled zooms (≤ ×1.15). Max once every 5–6 s.
 
 ## Choosing <a id="choose"></a>
@@ -56,5 +56,5 @@ A panel with a 45° leading edge (echoing the diagonal cuts of the Z symbol) swe
 | New chapter / new place | Jigsaw / wood-desk reveal |
 | Energy spike / dramatic image | Whip fly-in with blur |
 | Montage of visually similar shots | Hard cut / match cut |
-| ZIGZAG brand video, feature change / to logo | 45° diagonal wipe (#025383) |
+| ZIGZAG brand video, feature change / to logo | 45° diagonal wipe (#015482) |
 | End of video | Pull-out + elements converging on a final hero (e.g., world map + vault + gold + "LEGACY" stamp); hold 1.5–2 s |

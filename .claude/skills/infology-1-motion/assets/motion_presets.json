@@ -21,7 +21,7 @@
     "name": "ZIGZAG",
     "source": "ZIGZAG BAGS Brand Identity Guidelines 2026 v1.2",
     "status": "fonts are guideline candidates, pending approval; blue verified",
-    "colors": {"brand_blue": "#025383", "white": "#FFFFFF", "provisional_dark": "#0B1F2D"},
+    "colors": {"brand_blue": "#015482", "white": "#FFFFFF", "provisional_dark": "#0B1F2D"},
     "fonts": {
       "latin_headline": {"family": "Montserrat", "weight": 800, "case": "upper"},
       "latin_body": {"family": "Montserrat", "weight": 500},
@@ -29,7 +29,7 @@
       "arabic_headline": {"family": "Cairo", "weight": 800},
       "arabic_body": {"family": "Cairo", "weight": 600}
     },
-    "caption": {"highlight": "#025383", "highlight_text": "#FFFFFF"},
+    "caption": {"highlight": "#015482", "highlight_text": "#FFFFFF"},
     "logo": {
       "master": "assets/brand/zigzag-logo-master.png",
       "transparent": "assets/brand/zigzag-logo-transparent.png",
@@ -38,7 +38,7 @@
       "watermark": {"width_pct": [18, 22], "opacity": [0.6, 0.7], "corner": "top"},
       "end_card": {"width_pct": [55, 65], "tagline": "BUILT FOR MOTION.", "sequence_s": [0.6, 0.3, 0.3, 2.0]}
     },
-    "transition": {"diagonal_wipe": {"angle": 45, "dur": [0.4, 0.6], "color": "#025383"}}
+    "transition": {"diagonal_wipe": {"angle": 45, "dur": [0.4, 0.6], "color": "#015482"}}
   },
   "easing": {
     "out_cubic": [0.33, 1, 0.68, 1],

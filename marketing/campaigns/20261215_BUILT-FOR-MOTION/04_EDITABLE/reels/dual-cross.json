@@ -1,0 +1,32 @@
+{"end": 19.4, "watermark": [2.75, 15.9],
+ "wipes": [{"at": 2.5, "dur": 0.5}, {"at": 9.7, "dur": 0.5}, {"at": 15.65, "dur": 0.5}],
+ "scenes": [
+  {"start": 0, "end": 2.75, "texture": true, "push": [1, 1.04], "els": [
+    {"t": "txt", "cls": "ar h1", "html": "موبايلك", "style": "right:84px;top:500px", "in": 0.15, "move": "up"},
+    {"t": "txt", "cls": "ar h1", "html": "مفاتيحك", "style": "right:84px;top:670px", "in": 0.65, "move": "up"},
+    {"t": "txt", "cls": "ar h1", "html": "محفظتك", "style": "right:84px;top:840px", "in": 1.15, "move": "up"},
+    {"t": "txt", "cls": "ar h2 box", "html": "كله في مكان واحد", "style": "right:84px;top:1090px", "in": 1.7, "move": "pop"}]},
+  {"start": 2.75, "end": 6.6, "push": [1, 1.08], "els": [
+    {"t": "img", "src": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/dual-cross_image.jpg", "style": "left:90px;top:330px;width:900px;height:760px", "in": 0.05, "move": "settle", "dur": 0.6},
+    {"t": "txt", "cls": "tag", "html": "Waist Bag / Crossbody", "style": "right:84px;top:1170px", "in": 0.5, "move": "fade", "dur": 0.4},
+    {"t": "txt", "cls": "name", "html": "DUAL CROSS", "style": "right:84px;top:1235px", "in": 0.8, "move": "up"},
+    {"t": "txt", "cls": "sub", "html": "شنطة وسط وكروس في واحدة", "style": "right:84px;top:1410px", "in": 1.35, "move": "up"}]},
+  {"start": 6.6, "end": 9.95, "push": [1, 1.05], "els": [
+    {"t": "img", "src": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/dual-cross_hover.jpg", "style": "left:90px;top:330px;width:900px;height:760px", "in": 0, "move": "fade", "dur": 0.2},
+    {"t": "txt", "cls": "ar h2", "html": "٣ جيوب بسوستة", "style": "right:84px;top:1170px", "in": 0.3, "move": "up"},
+    {"t": "line", "style": "right:84px;top:1325px;width:520px", "in": 0.75, "move": "draw", "dur": 0.8},
+    {"t": "txt", "cls": "sub", "html": "رئيسي • أمامي • خلفي", "style": "right:84px;top:1370px", "in": 1.35, "move": "up"}]},
+  {"start": 9.95, "end": 13.3, "push": [1.06, 1.15], "els": [
+    {"t": "img", "src": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/dual-cross_image.jpg", "style": "left:90px;top:330px;width:900px;height:760px", "in": 0.05, "move": "settle", "dur": 0.6},
+    {"t": "txt", "cls": "ar h2", "html": "حزام بيتظبط", "style": "right:84px;top:1170px", "in": 0.45, "move": "up"},
+    {"t": "txt", "cls": "sub", "html": "على وسطك أو على كتفك", "style": "right:84px;top:1330px", "in": 1.1, "move": "up"}]},
+  {"start": 13.3, "end": 15.9, "push": [1, 1.04], "els": [
+    {"t": "img", "src": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/dual-cross_image.jpg", "style": "left:40px;top:430px;width:520px;height:500px", "in": 0.05, "move": "right"},
+    {"t": "img", "src": "/home/user/zigzag-ai-customer-service/marketing/brand/01_PRODUCT_SOURCE/photos/dual-cross_hover.jpg", "style": "left:520px;top:430px;width:520px;height:500px", "in": 0.4, "move": "pop"},
+    {"t": "txt", "cls": "ar h1 box", "html": "٩ ألوان", "style": "right:84px;top:1060px", "in": 0.85, "move": "pop"},
+    {"t": "txt", "cls": "sub", "html": "خفيفة وعملية لكل مشوار", "style": "right:84px;top:1290px", "in": 1.35, "move": "up"}]},
+  {"start": 15.9, "end": 19.4, "push": [1, 1], "els": [
+    {"t": "img", "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/logo_tight.png", "style": "left:216px;top:620px;width:648px", "in": 0.2, "move": "settle", "dur": 0.6},
+    {"t": "txt", "cls": "tag", "html": "BUILT FOR MOTION.", "style": "left:0;width:1080px;text-align:center;top:1110px", "in": 1.1, "move": "fade", "dur": 0.3},
+    {"t": "txt", "html": "<span class='cta'>اطلبها من <bdi>zigzag-bags.com</bdi></span>", "style": "left:0;width:1080px;text-align:center;top:1250px;direction:rtl", "in": 1.4, "move": "up", "dur": 0.4}]}
+ ]}

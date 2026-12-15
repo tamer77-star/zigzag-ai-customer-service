@@ -5,10 +5,10 @@ Source: *ZIGZAG BAGS Brand Identity Guidelines 2026, Master Document v1.2* (copy
 Contents: [status](#status) · [fonts](#fonts) · [colors](#colors) · [logo](#logo) · [motion rules from the brand](#motion) · [voice](#voice) · [how it overrides the styles](#override)
 
 ## Status of the data (read first) <a id="status"></a>
-- **Verified in the guidelines**: logo structure, tagline wording, white background, primary blue **#025383** (RGB 2, 83, 131), the official brand blue confirmed by the owner (15/12/2026). The vector logo file is filled #015482; leave the logo file as supplied, never recolour it.
+- **Verified in the guidelines**: logo structure, tagline wording, white background, primary blue **#015482** (RGB 1, 84, 130): the fill of the official vector logo `print.svg`, confirmed by the owner as the brand blue (15/12/2026). Style Guide v1.0 lists #025383 (sampled from a raster); do not use it.
 - **Recommendations only (pending brand approval)**: exact font families, extended palette. Use the candidates below as working defaults, and say so in the hand-over line ("fonts are the guideline candidates, not yet approved"). The moment the user supplies official fonts, replace the family names in this file and in `assets/motion_presets.json` (`brand.fonts`).
 - Orange, lime and extra blues from earlier drafts are **not** official: don't use them.
-- A dark neutral is **pending approval**: for dark text/backgrounds use #025383 on white by default; if a dark neutral is unavoidable, use near-black #0B1F2D and flag it as provisional.
+- A dark neutral is **pending approval**: for dark text/backgrounds use #015482 on white by default; if a dark neutral is unavoidable, use near-black #0B1F2D and flag it as provisional.
 
 ## Fonts <a id="fonts"></a>
 | Role | Family (candidate) | Weight | Case / tracking | Use in motion |
@@ -24,17 +24,17 @@ Rules
 - **Never retype the logo's lettering** (ZIGZAG wordmark, tagline inside the lockup) with these fonts: only the supplied logo artwork shows the wordmark. The tagline may appear as live text *separately* from the logo (end card), in Barlow Condensed Light.
 - Arabic and English in one frame: Arabic is the larger/primary line when the audience is Egyptian; keep the same weight class across both scripts; RTL layout for Arabic captions, highlight box moves right-to-left word by word.
 - Sizes at 720×1280 (scale proportionally): headline 64–84 px, caption 36–40 px, supporting label 22–26 px with wide tracking, CTA 44–52 px.
-- Caption text color: white with a soft dark shadow on busy scenes, or #025383 on light scenes. Highlight box: **#025383** with white text (replaces the generic blue #2F6FDE in Style A).
+- Caption text color: white with a soft dark shadow on busy scenes, or #015482 on light scenes. Highlight box: **#015482** with white text (replaces the generic blue #2F6FDE in Style A).
 
 ## Colors <a id="colors"></a>
 | Token | Hex | Use |
 |---|---|---|
-| `brand_blue` | **#025383** (RGB 2, 83, 131) | Logo, highlight boxes, lines, arrows, CTA button fill, text on light |
+| `brand_blue` | **#015482** (RGB 1, 84, 130) | Logo, highlight boxes, lines, arrows, CTA button fill, text on light |
 | `white` | **#FFFFFF** | Logo background, text on blue, clean end cards |
 | `provisional_dark` | #0B1F2D | Only if a dark neutral is required; flag as provisional |
 
 - Keep the brand layer **restrained**: blue and white carry the overlays (titles, captions, highlights, lines, CTA). Scene artwork may use its own palette (Style A tans, Style C golds), but the overlay graphics on top of it use the brand blue.
-- Contrast: white on #025383 is high-contrast (≈ 8:1). Don't put #025383 text on dark photo areas.
+- Contrast: white on #015482 is high-contrast (≈ 8:1). Don't put #015482 text on dark photo areas.
 - Packaging/e-commerce style frames: dominant logo, restrained blue, lots of white.
 
 ## Logo <a id="logo"></a>
@@ -69,8 +69,8 @@ Confident, friendly, direct, energetic, concise. Egyptian Arabic for local socia
 ## How the brand layer overrides the styles <a id="override"></a>
 | Item | Default in styles | For ZIGZAG |
 |---|---|---|
-| Caption highlight | #2F6FDE | **#025383** |
-| Accent lines/arrows | red #C8322B | **#025383** (red only if the scene art itself needs it, e.g., red string in Style A: keep as scene art, not as overlay) |
+| Caption highlight | #2F6FDE | **#015482** |
+| Accent lines/arrows | red #C8322B | **#015482** (red only if the scene art itself needs it, e.g., red string in Style A: keep as scene art, not as overlay) |
 | Headline/caption font | generic bold sans | **Montserrat ExtraBold/Medium** (Arabic: **Cairo**) |
 | Small labels | typewriter | **Barlow Condensed Light**, wide tracking |
 | Transition | per style | add **45° diagonal wipe**; use paper slide-over/whip only if the scene art is paper-collage |
