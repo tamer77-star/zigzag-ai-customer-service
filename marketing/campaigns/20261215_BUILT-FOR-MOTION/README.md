@@ -6,7 +6,7 @@ Status of every file: **REVIEW** (nothing here is approved or published).
 
 ## What is in it
 
-| File (05_FINAL_EXPORTS) | Format | What it is |
+| File (`marketing/media/2026-12-15/`) | Format | What it is |
 |---|---|---|
 | `ZIGZAG_IG_REEL_BUILT-FOR-MOTION-A_AR_1080x1920_v01_REVIEW.mp4` | Reel 9:16 | Brand reel «جاهزة ليومك»: day in motion → logo end card |
 | `ZIGZAG_IG_REEL_BUILT-FOR-MOTION-B_AR_1080x1920_v01_REVIEW.mp4` | Reel 9:16 | Brand reel «شنطتك لكل مشوار»: question hook → logo end card |
