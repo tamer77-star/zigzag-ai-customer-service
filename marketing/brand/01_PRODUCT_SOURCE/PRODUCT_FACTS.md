@@ -1,5 +1,7 @@
 # ZIGZAG product facts (copied from zigzag-bags.com, 2026-12-15)
 
+**Store offers (owner, 15/12/2026):** free shipping on orders over 750 EGP · 5% off when paying online. Payment: cash on delivery or online (site settings). WhatsApp 01112407111.
+
 Source: the official store's own product pages. Use only what is written here or visible in the photos. Prices and stock change on the site: confirm them with the owner / Google Sheets before any creative shows them.
 
 ## sprint

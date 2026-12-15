@@ -102,3 +102,20 @@ BUILT FOR MOTION.
 
 **TikTok** (عنوان: CURLY | ZIGZAG BAGS)
 CURLY بـ 599 جنيه 🎒 جيب خلفي بعرض الشنطة، جيبين جانب، و7 ألوان. اطلب على واتساب 01112407111 #ZIGZAGBAGS #CURLY #شنط
+
+---
+
+## Reel — عرض الشحن المجاني (style 3, offers)
+**ملف:** `ZIGZAG_IG_REEL_OFFER-FREE-SHIPPING_S3_AR_1080x1920_v01_REVIEW.mp4` — العرض من المالك (15/12)، الأسعار من الموقع (15/12).
+
+**Instagram / Facebook**
+طلبك فوق 750 جنيه؟ الشحن علينا 🚚
+FUSION بـ 799 · URBAN PRO بـ 759 · EDITOR بـ 920 جنيه، وأي طلب فوق 750 جنيه شحنه مجاني.
+💵 الدفع عند الاستلام أو أونلاين، ولو دفعت أونلاين ليك خصم 5%.
+اطلب من zigzag-bags.com
+BUILT FOR MOTION.
+
+#ZIGZAGBAGS #شحن_مجاني #BuiltForMotion #شنط_ظهر
+
+**TikTok** (عنوان: الشحن علينا | ZIGZAG BAGS)
+طلبك فوق 750 جنيه؟ الشحن مجاني 🚚 FUSION وURBAN PRO وEDITOR. اطلب من zigzag-bags.com #ZIGZAGBAGS #شحن_مجاني #شنط

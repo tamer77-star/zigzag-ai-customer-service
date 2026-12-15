@@ -39,6 +39,16 @@ the music bed + SFX, log every file in `marketing/media/MEDIA_LOG.md`.
   (WhatsApp number from the site settings).
 - Out of stock (stock 0) → do not feature it.
 
+## Owner-approved offers (stated by the owner in chat, 15/12/2026)
+
+| Offer | Exact wording to use | Status |
+|---|---|---|
+| Free shipping on orders over 750 EGP | «شحن مجاني لو طلبك فوق 750 جنيه» | Running on the site, no end date given |
+| 5 % off when paying online | «خصم 5% لو دفعت أونلاين» | Running on the site, no end date given |
+
+One offer per video. No countdown or «لفترة محدودة» unless the owner gives an end date. Re-check with the owner
+before each new campaign that both are still running.
+
 ## Daily variety (no two days alike)
 
 Rotate on five axes and log them in `MEDIA_LOG.md`, so each new reel differs from the previous 3 on at least 3 axes:
