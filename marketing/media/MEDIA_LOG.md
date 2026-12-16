@@ -44,17 +44,19 @@ Already published without a cover: BUILT-FOR-MOTION-A and DUAL-CROSS — covers 
 
 | Day | Publish | File | Style | Status |
 |---|---|---|---|---|
-| 1 | 22/12 | ZIGZAG_IG_REEL_URBAN-CLASSIC_S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 | REVIEW |
-| 2 | 23/12 | ZIGZAG_IG_REEL_D02-ONLINE5-S5_VO_AR_1080x1920_v01_REVIEW.mp4 | style 5 kinetic | REVIEW |
-| 3 | 24/12 | ZIGZAG_IG_REEL_D03-GRAND-CROSS-S1_VO_AR_1080x1920_v01_REVIEW.mp4 | style 1 fast | REVIEW |
-| 4 | 25/12 | ZIGZAG_IG_REEL_D04-BUNDLE-FREE-SHIPPING-S3_VO_AR_1080x1920_v01_REVIEW.mp4 | style 3 offer | REVIEW |
-| 5 | 26/12 | ZIGZAG_IG_REEL_D05-EDITOR-S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 product + graphics | REVIEW |
-| 6 | 27/12 | ZIGZAG_IG_REEL_D06-MIDTERM-S6_VO_AR_1080x1920_v01_REVIEW.mp4 | style 6 seasonal | REVIEW |
-| 7 | 28/12 | ZIGZAG_IG_REEL_D07-POCKET-S1_VO_AR_1080x1920_v01_REVIEW.mp4 | style 1 fast | REVIEW |
-| 8 | 29/12 | ZIGZAG_IG_REEL_D08-MINIES-CROSS-S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 product + graphics | REVIEW |
-| 9 | 30/12 | ZIGZAG_IG_REEL_D09-NEWYEAR-GIFTS-S6_VO_AR_1080x1920_v01_REVIEW.mp4 | style 6 seasonal | REVIEW |
-| 10 | 31/12 | ZIGZAG_IG_REEL_D10-FUSION-FREE-SHIPPING-S3_VO_AR_1080x1920_v01_REVIEW.mp4 | style 3 offer | REVIEW |
-| 11 | 01/01 | ZIGZAG_IG_REEL_D11-URBAN-PRO-S5_VO_AR_1080x1920_v01_REVIEW.mp4 | style 5 kinetic | REVIEW |
-| 12 | 02/01 | ZIGZAG_IG_REEL_D12-BEAUTY-S1_VO_AR_1080x1920_v01_REVIEW.mp4 | style 1 fast | REVIEW |
-| 13 | 03/01 | ZIGZAG_IG_REEL_D13-URBAN-CUT-S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 product + graphics | REVIEW |
-| 14 | 04/01 | ZIGZAG_IG_REEL_D14-NEXT-TERM-S6_VO_AR_1080x1920_v01_REVIEW.mp4 | style 6 seasonal | REVIEW |
+| 1 | 22/12 | ZIGZAG_IG_REEL_URBAN-CLASSIC_S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 | SCHEDULED: IG+FB 21:00 (id 471108155) · TikTok 18:00 (id 471108250), Riyadh time, with cover |
+| 2 | 23/12 | ZIGZAG_IG_REEL_D02-ONLINE5-S5_VO_AR_1080x1920_v01_REVIEW.mp4 | style 5 kinetic | SCHEDULED: IG+FB 21:00 (id 471108423) · TikTok 18:00 (id 471108521), Riyadh time, with cover |
+| 3 | 24/12 | ZIGZAG_IG_REEL_D03-GRAND-CROSS-S1_VO_AR_1080x1920_v01_REVIEW.mp4 | style 1 fast | SCHEDULED: IG+FB 21:00 (id 471108622) · TikTok 18:00 (id 471108692), Riyadh time, with cover |
+| 4 | 25/12 | ZIGZAG_IG_REEL_D04-BUNDLE-FREE-SHIPPING-S3_VO_AR_1080x1920_v01_REVIEW.mp4 | style 3 offer | SCHEDULED: IG+FB 20:00 (id 471108805) · TikTok 18:00 (id 471108915), Riyadh time, with cover |
+| 5 | 26/12 | ZIGZAG_IG_REEL_D05-EDITOR-S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 product + graphics | SCHEDULED: IG+FB 20:00 (id 471109102) · TikTok 18:00 (id 471109173), Riyadh time, with cover |
+| 6 | 27/12 | ZIGZAG_IG_REEL_D06-MIDTERM-S6_VO_AR_1080x1920_v01_REVIEW.mp4 | style 6 seasonal | SCHEDULED: IG+FB 21:00 (id 471109274) · TikTok 18:00 (id 471109365), Riyadh time, with cover |
+| 7 | 28/12 | ZIGZAG_IG_REEL_D07-POCKET-S1_VO_AR_1080x1920_v01_REVIEW.mp4 | style 1 fast | SCHEDULED: IG+FB 21:00 (id 471109495) · TikTok 18:00 (id 471109584), Riyadh time, with cover |
+| 8 | 29/12 | ZIGZAG_IG_REEL_D08-MINIES-CROSS-S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 product + graphics | SCHEDULED: IG+FB 21:00 (id 471109942) · TikTok 18:00 (id 471110024), Riyadh time, with cover |
+| 9 | 30/12 | ZIGZAG_IG_REEL_D09-NEWYEAR-GIFTS-S6_VO_AR_1080x1920_v01_REVIEW.mp4 | style 6 seasonal | SCHEDULED: IG+FB 21:00 (id 471110112) · TikTok 18:00 (id 471110194), Riyadh time, with cover |
+| 10 | 31/12 | ZIGZAG_IG_REEL_D10-FUSION-FREE-SHIPPING-S3_VO_AR_1080x1920_v01_REVIEW.mp4 | style 3 offer | SCHEDULED: IG+FB 21:00 (id 471110296) · TikTok 18:00 (id 471110409), Riyadh time, with cover |
+| 11 | 01/01 | ZIGZAG_IG_REEL_D11-URBAN-PRO-S5_VO_AR_1080x1920_v01_REVIEW.mp4 | style 5 kinetic | SCHEDULED: IG+FB 20:00 (id 471110537) · TikTok 18:00 (id 471110664), Riyadh time, with cover |
+| 12 | 02/01 | ZIGZAG_IG_REEL_D12-BEAUTY-S1_VO_AR_1080x1920_v01_REVIEW.mp4 | style 1 fast | SCHEDULED: IG+FB 20:00 (id 471110865) · TikTok 18:00 (id 471110976), Riyadh time, with cover |
+| 13 | 03/01 | ZIGZAG_IG_REEL_D13-URBAN-CUT-S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 product + graphics | SCHEDULED: IG+FB 21:00 (id 471111084) · TikTok 18:00 (id 471111158), Riyadh time, with cover |
+| 14 | 04/01 | ZIGZAG_IG_REEL_D14-NEXT-TERM-S6_VO_AR_1080x1920_v01_REVIEW.mp4 | style 6 seasonal | SCHEDULED: IG+FB 21:00 (id 471111260) · TikTok 18:00 (id 471111382), Riyadh time, with cover |
+
+Scheduled 16/12 in Metricool after owner approval («جدول»): all 14 days on Instagram + Facebook (Reel) and TikTok, each with its designed cover via videoThumbnailUrl. Cairo time = Riyadh − 1 h.
