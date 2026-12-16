@@ -30,3 +30,9 @@ Copied to `C:\media\ZIGZAG-MEDIA\2026-12-15\` on 2026-12-15; removed from GitHub
 | ZIGZAG_IG_REEL_CURLY_S1_AR_1080x1920_v01_REVIEW.mp4 | Reel 14.6 s · style 1 fast product motion · hook: price slam (599 جنيه, live site 15/12) · transitions: hard cuts + whip · layout: blue/white alternating · CTA WhatsApp | CURLY | SCHEDULED 16/12: IG+FB 21:00 (id 470133897) · TikTok 18:00 (id 470133985), Riyadh time |
 | ZIGZAG_IG_REEL_OFFER-FREE-SHIPPING_S3_AR_1080x1920_v01_REVIEW.mp4 | Reel 14.6 s · style 3 offers · offer: free shipping over 750 (owner, 15/12) · hook: number 750 · products FUSION 799 / URBAN PRO 759 / EDITOR 920 (live site 15/12) · transitions: whip + slam cuts · layout: full blue · CTA site | OFFER | SCHEDULED 17/12: IG+FB 21:00 (id 470134473) · TikTok 18:00 (id 470134578), Riyadh time |
 | ../brand/03_VOICE/VO_TEST_URBAN-CLASSIC_MAMDOH.mp3 · _SATTAR.mp3 | Voice-over test, 14 s, ElevenLabs eleven_v4 (16/12, old free account) | 14-day plan day 1 | REVIEW — owner picks a voice |
+
+## 2026-12-16
+
+| File | Type | Campaign | Status |
+|---|---|---|---|
+| ZIGZAG_IG_REEL_URBAN-CLASSIC_S2_VO_AR_1080x1920_v01_REVIEW.mp4 | Reel 15.8 s · 14-day plan day 1 (22/12) · style 2 · hook: question · VO Mamdoh · price 740 (site 16/12) · diagonal wipes · white + blue · CTA site | URBAN CLASSIC | REVIEW |
