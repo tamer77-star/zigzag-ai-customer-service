@@ -1,0 +1,223 @@
+{
+ "end": 13.25,
+ "watermark": [
+  0,
+  9.85
+ ],
+ "wipes": [],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 1.1,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/grand-cross-image.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "slam",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>399</bdi> جنيه",
+     "style": "left:50%;top:1200px;white-space:nowrap;background:#fff;color:#015482;padding:4px 40px 20px;border-radius:18px",
+     "in": 0.45,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "GRAND CROSS",
+     "style": "left:0;width:1080px;text-align:center;top:1450px;direction:rtl;color:#fff;font-size:100px",
+     "in": 0.2,
+     "move": "whip",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 1.1,
+   "end": 3.15,
+   "push": [
+    1,
+    1.06
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/grand-cross-hover.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>399</bdi> جنيه",
+     "style": "left:50%;top:1220px;white-space:nowrap;background:#015482;color:#fff;padding:4px 40px 20px;border-radius:18px;font-size:150px",
+     "in": 0.1,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "بس!",
+     "style": "left:0;width:1080px;text-align:center;top:1450px;direction:rtl",
+     "in": 1.5,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 3.15,
+   "end": 5.6,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/grand-cross-image.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "جيب رئيسي بسوستة",
+     "style": "right:84px;top:1200px;white-space:nowrap;color:#fff",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "sub",
+     "html": "وجيب قدّام بسوستة",
+     "style": "right:84px;top:1350px;white-space:nowrap;color:#fff",
+     "in": 1.17,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 5.6,
+   "end": 7.05,
+   "push": [
+    1.04,
+    1.12
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/grand-cross-hover.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "حزام كتف بيتظبط",
+     "style": "right:84px;top:1200px;white-space:nowrap",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 7.05,
+   "end": 9.85,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "4",
+     "style": "left:0;width:1080px;text-align:center;top:520px;font-size:380px;line-height:1;color:#fff",
+     "in": 0.07,
+     "move": "slam",
+     "dur": 0.3
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "ألوان",
+     "style": "left:0;width:1080px;text-align:center;top:930px;direction:rtl;color:#fff",
+     "in": 0.42,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "sub",
+     "html": "خفيفة ومعاك في كل خروجة",
+     "style": "left:0;width:1080px;text-align:center;top:1150px;direction:rtl;color:#fff",
+     "in": 0.85,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 9.85,
+   "end": 13.25,
+   "push": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/logo_tight.png",
+     "style": "left:216px;top:600px;width:648px",
+     "in": 0.1,
+     "move": "settle",
+     "dur": 0.6
+    },
+    {
+     "t": "txt",
+     "cls": "tag",
+     "html": "BUILT FOR MOTION.",
+     "style": "left:0;width:1080px;text-align:center;top:1090px;direction:rtl",
+     "in": 1.0,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "",
+     "html": "<span class='cta' style='font-size:54px'>اطلبها على واتساب <bdi>01112407111</bdi></span>",
+     "style": "left:0;width:1080px;text-align:center;top:1230px;direction:rtl",
+     "in": 0.5,
+     "move": "up",
+     "dur": 0.4
+    }
+   ]
+  }
+ ]
+}

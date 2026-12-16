@@ -1,0 +1,209 @@
+{
+ "end": 12.45,
+ "watermark": [
+  0,
+  9.05
+ ],
+ "wipes": [],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.1,
+   "push": [
+    1,
+    1.08
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/minies-cross-image.png",
+     "style": "left:250px;top:240px;width:580px;height:900px",
+     "in": 0,
+     "move": "settle",
+     "dur": 0.4
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "MINIES' CROSS",
+     "style": "left:0;width:1080px;text-align:center;top:1180px;direction:rtl;font-size:96px",
+     "in": 0.1,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>285</bdi> جنيه",
+     "style": "left:50%;top:1340px;white-space:nowrap;background:#015482;color:#fff;padding:4px 40px 20px;border-radius:18px",
+     "in": 0.7,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    }
+   ]
+  },
+  {
+   "start": 3.1,
+   "end": 4.7,
+   "push": [
+    1.05,
+    1.18
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/minies-cross-hover.png",
+     "style": "left:180px;top:180px;width:720px;height:1000px",
+     "in": 0,
+     "move": "fade",
+     "dur": 0.15
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "صغيرة وخفيفة",
+     "style": "right:84px;top:1230px;white-space:nowrap",
+     "in": 0.1,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 4.7,
+   "end": 6.85,
+   "push": [
+    1.05,
+    1.18
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/minies-cross-image.png",
+     "style": "left:180px;top:180px;width:720px;height:1000px",
+     "in": 0,
+     "move": "fade",
+     "dur": 0.15
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "جيب رئيسي",
+     "style": "right:84px;top:1230px;white-space:nowrap",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "sub",
+     "html": "وجيب قدّام بسوستة",
+     "style": "right:84px;top:1375px;white-space:nowrap",
+     "in": 1.1,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 6.85,
+   "end": 8.05,
+   "push": [
+    1.08,
+    1.2
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/minies-cross-hover.png",
+     "style": "left:180px;top:180px;width:720px;height:1000px",
+     "in": 0,
+     "move": "fade",
+     "dur": 0.15
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "حزام بيتظبط",
+     "style": "right:84px;top:1230px;white-space:nowrap",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 8.05,
+   "end": 9.05,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/minies-cross-image.png",
+     "style": "left:40px;top:330px;width:500px;height:760px",
+     "in": 0,
+     "move": "right",
+     "dur": 0.35
+    },
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/minies-cross-hover.png",
+     "style": "left:540px;top:330px;width:500px;height:760px",
+     "in": 0.12,
+     "move": "pop",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>3</bdi> ألوان",
+     "style": "left:50%;top:1170px;white-space:nowrap;background:#015482;color:#fff;padding:4px 40px 20px;border-radius:18px;direction:rtl",
+     "in": 0.05,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%)"
+    }
+   ]
+  },
+  {
+   "start": 9.05,
+   "end": 12.45,
+   "push": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/logo_tight.png",
+     "style": "left:216px;top:600px;width:648px",
+     "in": 0.1,
+     "move": "settle",
+     "dur": 0.6
+    },
+    {
+     "t": "txt",
+     "cls": "tag",
+     "html": "BUILT FOR MOTION.",
+     "style": "left:0;width:1080px;text-align:center;top:1090px;direction:rtl",
+     "in": 1.0,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "",
+     "html": "<span class='cta' style='font-size:54px'>اطلبها على واتساب <bdi>01112407111</bdi></span>",
+     "style": "left:0;width:1080px;text-align:center;top:1230px;direction:rtl",
+     "in": 0.5,
+     "move": "up",
+     "dur": 0.4
+    }
+   ]
+  }
+ ]
+}

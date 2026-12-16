@@ -1,0 +1,206 @@
+{
+ "end": 12.7,
+ "watermark": [
+  0,
+  9.3
+ ],
+ "wipes": [],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 1.5,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "sub",
+     "html": "آخر يوم في السنة",
+     "style": "left:0;width:1080px;text-align:center;top:220px;direction:rtl;color:#fff",
+     "in": 0.05,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/fusion-image.png",
+     "style": "left:270px;top:330px;width:540px;height:860px",
+     "in": 0,
+     "move": "slam",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>799</bdi> جنيه",
+     "style": "left:50%;top:1260px;white-space:nowrap;background:#fff;color:#015482;padding:4px 40px 20px;border-radius:18px",
+     "in": 0.6,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 1.5,
+   "end": 3.7,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "FUSION",
+     "style": "left:0;width:1080px;text-align:center;top:430px;direction:rtl;color:#fff;font-size:140px",
+     "in": 0.05,
+     "move": "whip",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "799",
+     "style": "left:0;width:1080px;text-align:center;top:640px;font-size:360px;line-height:1;color:#fff",
+     "in": 0.5,
+     "move": "slam",
+     "dur": 0.3
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "جنيه",
+     "style": "left:0;width:1080px;text-align:center;top:1010px;direction:rtl;color:#fff",
+     "in": 0.9,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 3.7,
+   "end": 6.9,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "طلبك فوق",
+     "style": "left:0;width:1080px;text-align:center;top:480px;direction:rtl",
+     "in": 0.4,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "750",
+     "style": "left:0;width:1080px;text-align:center;top:660px;font-size:360px;line-height:1",
+     "in": 1.0,
+     "move": "slam",
+     "dur": 0.3
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "الشحن علينا",
+     "style": "left:50%;top:1110px;white-space:nowrap;background:#015482;color:#fff;padding:4px 40px 20px;border-radius:18px;direction:rtl;font-size:120px",
+     "in": 2.15,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%)"
+    }
+   ]
+  },
+  {
+   "start": 6.9,
+   "end": 9.3,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/fusion-hover.png",
+     "style": "left:40px;top:380px;width:500px;height:760px",
+     "in": 0,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/fusion-image.png",
+     "style": "left:540px;top:380px;width:500px;height:760px",
+     "in": 0.15,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "شنطة ظهر رياضية",
+     "style": "left:0;width:1080px;text-align:center;top:1180px;direction:rtl;color:#fff",
+     "in": 0.15,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>7</bdi> ألوان",
+     "style": "left:50%;top:1360px;white-space:nowrap;background:#fff;color:#015482;padding:4px 40px 20px;border-radius:18px;direction:rtl",
+     "in": 1.3,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%)"
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 9.3,
+   "end": 12.7,
+   "push": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/logo_tight.png",
+     "style": "left:216px;top:600px;width:648px",
+     "in": 0.1,
+     "move": "settle",
+     "dur": 0.6
+    },
+    {
+     "t": "txt",
+     "cls": "tag",
+     "html": "BUILT FOR MOTION.",
+     "style": "left:0;width:1080px;text-align:center;top:1090px;direction:rtl",
+     "in": 1.0,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "",
+     "html": "<span class='cta' style='font-size:56px'>اطلبها من <bdi>zigzag-bags.com</bdi></span>",
+     "style": "left:0;width:1080px;text-align:center;top:1230px;direction:rtl",
+     "in": 0.5,
+     "move": "up",
+     "dur": 0.4
+    }
+   ]
+  }
+ ]
+}

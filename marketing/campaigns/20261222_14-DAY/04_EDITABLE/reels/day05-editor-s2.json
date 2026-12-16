@@ -1,0 +1,254 @@
+{
+ "end": 13.85,
+ "watermark": [
+  0,
+  10.45
+ ],
+ "wipes": [
+  {
+   "at": 1.95,
+   "dur": 0.5
+  },
+  {
+   "at": 10.2,
+   "dur": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/editor-image.png",
+     "style": "left:250px;top:290px;width:580px;height:760px",
+     "in": 0,
+     "move": "settle",
+     "dur": 0.4
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "رايح الجيم<br>ولا مسافر الويكند؟",
+     "style": "left:0;width:1080px;text-align:center;top:1090px;direction:rtl",
+     "in": 0.1,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>920</bdi> جنيه",
+     "style": "left:50%;top:1400px;white-space:nowrap;background:#015482;color:#fff;padding:4px 40px 20px;border-radius:18px",
+     "in": 0.9,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    }
+   ],
+   "texture": true
+  },
+  {
+   "start": 2.2,
+   "end": 4.45,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/editor-image.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "fade",
+     "dur": 0.15
+    },
+    {
+     "t": "txt",
+     "cls": "tag",
+     "html": "Backpack · Travel & Gym",
+     "style": "left:0;width:1080px;text-align:center;top:1190px;direction:rtl",
+     "in": 0.05,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "EDITOR",
+     "style": "left:0;width:1080px;text-align:center;top:1250px;direction:rtl",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>920</bdi> جنيه",
+     "style": "left:50%;top:1420px;white-space:nowrap;background:#015482;color:#fff;padding:4px 40px 20px;border-radius:18px",
+     "in": 0.76,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    }
+   ]
+  },
+  {
+   "start": 4.45,
+   "end": 6.75,
+   "push": [
+    1,
+    1.07
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/editor-hover.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "settle",
+     "dur": 0.5
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "جيبين رئيسيين",
+     "style": "right:84px;top:1200px;white-space:nowrap",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "line",
+     "style": "right:84px;top:1345px;width:520px",
+     "in": 0.5,
+     "move": "draw",
+     "dur": 0.7
+    },
+    {
+     "t": "txt",
+     "cls": "sub",
+     "html": "وجيب قدّام بسوستة",
+     "style": "right:84px;top:1385px;white-space:nowrap",
+     "in": 1.07,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 6.75,
+   "end": 9.5,
+   "push": [
+    1.04,
+    1.13
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/editor-image.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "fade",
+     "dur": 0.15
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "جيبين شبك على الجنب",
+     "style": "right:84px;top:1200px;white-space:nowrap;font-size:80px",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "sub",
+     "html": "وحمّالات مبطّنة",
+     "style": "right:84px;top:1345px;white-space:nowrap",
+     "in": 1.45,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 9.5,
+   "end": 10.45,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/editor-image.png",
+     "style": "left:40px;top:420px;width:500px;height:620px",
+     "in": 0,
+     "move": "right",
+     "dur": 0.35
+    },
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/editor-hover.png",
+     "style": "left:540px;top:420px;width:500px;height:620px",
+     "in": 0.15,
+     "move": "pop",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>6</bdi> ألوان",
+     "style": "left:50%;top:1150px;white-space:nowrap;background:#015482;color:#fff;padding:4px 40px 20px;border-radius:18px;direction:rtl",
+     "in": 0.06,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%)"
+    }
+   ]
+  },
+  {
+   "start": 10.45,
+   "end": 13.85,
+   "push": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/logo_tight.png",
+     "style": "left:216px;top:600px;width:648px",
+     "in": 0.1,
+     "move": "settle",
+     "dur": 0.6
+    },
+    {
+     "t": "txt",
+     "cls": "tag",
+     "html": "BUILT FOR MOTION.",
+     "style": "left:0;width:1080px;text-align:center;top:1090px;direction:rtl",
+     "in": 1.0,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "",
+     "html": "<span class='cta' style='font-size:56px'>اطلبها من <bdi>zigzag-bags.com</bdi></span>",
+     "style": "left:0;width:1080px;text-align:center;top:1230px;direction:rtl",
+     "in": 0.5,
+     "move": "up",
+     "dur": 0.4
+    }
+   ]
+  }
+ ]
+}

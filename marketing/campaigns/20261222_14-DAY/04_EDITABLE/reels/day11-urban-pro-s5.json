@@ -1,0 +1,263 @@
+{
+ "end": 13.95,
+ "watermark": [
+  0,
+  10.55
+ ],
+ "wipes": [],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 1.15,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "سنة",
+     "style": "left:0;width:1080px;text-align:center;top:600px;direction:rtl;font-size:240px",
+     "in": 0.12,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "جديدة",
+     "style": "left:0;width:1080px;text-align:center;top:900px;direction:rtl;font-size:240px",
+     "in": 0.42,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 1.15,
+   "end": 2.3,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/urban-pro-image.png",
+     "style": "left:290px;top:300px;width:500px;height:640px",
+     "in": 0.02,
+     "move": "pop",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "شنطة جديدة!",
+     "style": "left:0;width:1080px;text-align:center;top:1010px;direction:rtl;color:#fff",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>759</bdi> جنيه",
+     "style": "left:50%;top:1240px;white-space:nowrap;background:#fff;color:#015482;padding:4px 40px 20px;border-radius:18px",
+     "in": 0.35,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 2.3,
+   "end": 4.75,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/urban-pro-image.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "settle",
+     "dur": 0.4
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "URBAN PRO",
+     "style": "left:0;width:1080px;text-align:center;top:1200px;direction:rtl",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>759</bdi> جنيه",
+     "style": "left:50%;top:1370px;white-space:nowrap;background:#015482;color:#fff;padding:4px 40px 20px;border-radius:18px",
+     "in": 0.66,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    }
+   ]
+  },
+  {
+   "start": 4.75,
+   "end": 6.85,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "جيب قدّام",
+     "style": "left:0;width:1080px;text-align:center;top:620px;direction:rtl;color:#fff;font-size:170px",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "كبير",
+     "style": "left:0;width:1080px;text-align:center;top:830px;direction:rtl;color:#fff;font-size:170px",
+     "in": 0.3,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "وجيبين جنب",
+     "style": "left:0;width:1080px;text-align:center;top:1080px;direction:rtl;color:#fff",
+     "in": 1.17,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 6.85,
+   "end": 8.15,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/urban-pro-hover.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "حمّالات مبطّنة",
+     "style": "right:84px;top:1200px;white-space:nowrap",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 8.15,
+   "end": 9.35,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "6",
+     "style": "left:0;width:1080px;text-align:center;top:520px;font-size:380px;line-height:1;color:#fff",
+     "in": 0.05,
+     "move": "slam",
+     "dur": 0.3
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "ألوان",
+     "style": "left:0;width:1080px;text-align:center;top:930px;direction:rtl;color:#fff",
+     "in": 0.4,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 9.35,
+   "end": 10.55,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "ابدأ السنة صح",
+     "style": "left:50%;top:800px;white-space:nowrap;background:#015482;color:#fff;padding:4px 40px 20px;border-radius:18px;direction:rtl",
+     "in": 0.05,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%)"
+    }
+   ]
+  },
+  {
+   "start": 10.55,
+   "end": 13.95,
+   "push": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/logo_tight.png",
+     "style": "left:216px;top:600px;width:648px",
+     "in": 0.1,
+     "move": "settle",
+     "dur": 0.6
+    },
+    {
+     "t": "txt",
+     "cls": "tag",
+     "html": "BUILT FOR MOTION.",
+     "style": "left:0;width:1080px;text-align:center;top:1090px;direction:rtl",
+     "in": 1.0,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "",
+     "html": "<span class='cta' style='font-size:54px'>اطلب على واتساب <bdi>01112407111</bdi></span>",
+     "style": "left:0;width:1080px;text-align:center;top:1230px;direction:rtl",
+     "in": 0.5,
+     "move": "up",
+     "dur": 0.4
+    }
+   ]
+  }
+ ]
+}

@@ -39,3 +39,22 @@ Copied to `C:\media\ZIGZAG-MEDIA\2026-12-15\` on 2026-12-15; removed from GitHub
 
 Covers (16/12): `covers/ZIGZAG_COVER_*.jpg` set as thumbnails on all scheduled reels (CURLY, OFFER-FREE-SHIPPING, FUSION, LINEUP, BUILT-FOR-MOTION-B). Metricool post ids after the update: CURLY 470989263 / 470989324 · OFFER 470989423 / 470989497 · FUSION 470989607 / 470989694 · LINEUP 470989808 / 470989883 · B 470989991 / 470990047 (IG+FB / TikTok).
 Already published without a cover: BUILT-FOR-MOTION-A and DUAL-CROSS — covers ready in `covers/` for the owner to set in the Instagram app.
+
+14-day plan (22/12 → 4/1), all with Mamdoh voice-over, music ducked, designed blue/product covers in `covers/`:
+
+| Day | Publish | File | Style | Status |
+|---|---|---|---|---|
+| 1 | 22/12 | ZIGZAG_IG_REEL_URBAN-CLASSIC_S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 | REVIEW |
+| 2 | 23/12 | ZIGZAG_IG_REEL_D02-ONLINE5-S5_VO_AR_1080x1920_v01_REVIEW.mp4 | style 5 kinetic | REVIEW |
+| 3 | 24/12 | ZIGZAG_IG_REEL_D03-GRAND-CROSS-S1_VO_AR_1080x1920_v01_REVIEW.mp4 | style 1 fast | REVIEW |
+| 4 | 25/12 | ZIGZAG_IG_REEL_D04-BUNDLE-FREE-SHIPPING-S3_VO_AR_1080x1920_v01_REVIEW.mp4 | style 3 offer | REVIEW |
+| 5 | 26/12 | ZIGZAG_IG_REEL_D05-EDITOR-S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 product + graphics | REVIEW |
+| 6 | 27/12 | ZIGZAG_IG_REEL_D06-MIDTERM-S6_VO_AR_1080x1920_v01_REVIEW.mp4 | style 6 seasonal | REVIEW |
+| 7 | 28/12 | ZIGZAG_IG_REEL_D07-POCKET-S1_VO_AR_1080x1920_v01_REVIEW.mp4 | style 1 fast | REVIEW |
+| 8 | 29/12 | ZIGZAG_IG_REEL_D08-MINIES-CROSS-S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 product + graphics | REVIEW |
+| 9 | 30/12 | ZIGZAG_IG_REEL_D09-NEWYEAR-GIFTS-S6_VO_AR_1080x1920_v01_REVIEW.mp4 | style 6 seasonal | REVIEW |
+| 10 | 31/12 | ZIGZAG_IG_REEL_D10-FUSION-FREE-SHIPPING-S3_VO_AR_1080x1920_v01_REVIEW.mp4 | style 3 offer | REVIEW |
+| 11 | 01/01 | ZIGZAG_IG_REEL_D11-URBAN-PRO-S5_VO_AR_1080x1920_v01_REVIEW.mp4 | style 5 kinetic | REVIEW |
+| 12 | 02/01 | ZIGZAG_IG_REEL_D12-BEAUTY-S1_VO_AR_1080x1920_v01_REVIEW.mp4 | style 1 fast | REVIEW |
+| 13 | 03/01 | ZIGZAG_IG_REEL_D13-URBAN-CUT-S2_VO_AR_1080x1920_v01_REVIEW.mp4 | style 2 product + graphics | REVIEW |
+| 14 | 04/01 | ZIGZAG_IG_REEL_D14-NEXT-TERM-S6_VO_AR_1080x1920_v01_REVIEW.mp4 | style 6 seasonal | REVIEW |

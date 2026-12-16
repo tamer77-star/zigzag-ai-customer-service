@@ -1,0 +1,214 @@
+{
+ "end": 11.85,
+ "watermark": [
+  0,
+  8.45
+ ],
+ "wipes": [],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/beauty-image.png",
+     "style": "left:240px;top:300px;width:600px;height:780px",
+     "in": 0,
+     "move": "slam",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "BEAUTY",
+     "style": "left:0;width:1080px;text-align:center;top:1120px;direction:rtl;color:#fff",
+     "in": 0.2,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>520</bdi> جنيه",
+     "style": "left:50%;top:1280px;white-space:nowrap;background:#fff;color:#015482;padding:4px 40px 20px;border-radius:18px",
+     "in": 0.6,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 2.2,
+   "end": 5.0,
+   "push": [
+    1,
+    1.03
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/beauty-image.png",
+     "style": "left:40px;top:380px;width:480px;height:640px",
+     "in": 0,
+     "move": "fade",
+     "dur": 0.1
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "+",
+     "style": "left:0;width:1080px;text-align:center;top:560px;font-size:160px;color:#fff",
+     "in": 0.05,
+     "move": "pop",
+     "dur": 0.45
+    },
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/grand-cross-image.png",
+     "style": "left:560px;top:380px;width:480px;height:640px",
+     "in": 0.1,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "<bdi>520</bdi>",
+     "style": "left:150px;top:1060px;font-size:96px;color:#fff",
+     "in": 0.1,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "<bdi>399</bdi>",
+     "style": "left:690px;top:1060px;font-size:96px;color:#fff",
+     "in": 1.1,
+     "move": "slam",
+     "dur": 0.3
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "GRAND CROSS",
+     "style": "left:0;width:1080px;text-align:center;top:1230px;direction:rtl;color:#fff;font-size:80px",
+     "in": 0.5,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 5.0,
+   "end": 7.15,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "طلبك عدّى",
+     "style": "left:0;width:1080px;text-align:center;top:520px;direction:rtl",
+     "in": 0.1,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "750",
+     "style": "left:0;width:1080px;text-align:center;top:700px;font-size:360px;line-height:1",
+     "in": 0.78,
+     "move": "slam",
+     "dur": 0.3
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "جنيه",
+     "style": "left:0;width:1080px;text-align:center;top:1080px;direction:rtl",
+     "in": 1.2,
+     "move": "up",
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "start": 7.15,
+   "end": 8.45,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "الشحن علينا",
+     "style": "left:50%;top:760px;white-space:nowrap;background:#fff;color:#015482;padding:4px 40px 20px;border-radius:18px;direction:rtl;font-size:130px",
+     "in": 0.05,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%)"
+    },
+    {
+     "t": "txt",
+     "cls": "sub",
+     "html": "شحن مجاني لو طلبك فوق <bdi>750</bdi> جنيه",
+     "style": "left:0;width:1080px;text-align:center;top:1040px;direction:rtl;color:#fff",
+     "in": 0.4,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 8.45,
+   "end": 11.85,
+   "push": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/logo_tight.png",
+     "style": "left:216px;top:600px;width:648px",
+     "in": 0.1,
+     "move": "settle",
+     "dur": 0.6
+    },
+    {
+     "t": "txt",
+     "cls": "tag",
+     "html": "BUILT FOR MOTION.",
+     "style": "left:0;width:1080px;text-align:center;top:1090px;direction:rtl",
+     "in": 1.0,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "",
+     "html": "<span class='cta' style='font-size:56px'>اطلب الاتنين من <bdi>zigzag-bags.com</bdi></span>",
+     "style": "left:0;width:1080px;text-align:center;top:1230px;direction:rtl",
+     "in": 0.5,
+     "move": "up",
+     "dur": 0.4
+    }
+   ]
+  }
+ ]
+}

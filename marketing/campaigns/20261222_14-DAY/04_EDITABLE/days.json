@@ -1,0 +1,80 @@
+{
+ "day02-online5-s5": {
+  "vo": "VO_D02_ONLINE5.mp3",
+  "endcard": 9.2,
+  "end": 12.6,
+  "cover": 4.3
+ },
+ "day03-grand-cross-s1": {
+  "vo": "VO_D03_GRAND-CROSS.mp3",
+  "endcard": 9.85,
+  "end": 13.25,
+  "cover": 0.95
+ },
+ "day04-bundle-free-shipping-s3": {
+  "vo": "VO_D04_BUNDLE.mp3",
+  "endcard": 8.45,
+  "end": 11.85,
+  "cover": 4.8
+ },
+ "day05-editor-s2": {
+  "vo": "VO_D05_EDITOR.mp3",
+  "endcard": 10.45,
+  "end": 13.85,
+  "cover": 1.9
+ },
+ "day06-midterm-s6": {
+  "vo": "VO_D06_MIDTERM.mp3",
+  "endcard": 11.1,
+  "end": 14.5,
+  "cover": 1.05
+ },
+ "day07-pocket-s1": {
+  "vo": "VO_D07_POCKET.mp3",
+  "endcard": 10.3,
+  "end": 13.7,
+  "cover": 2.0
+ },
+ "day08-minies-cross-s2": {
+  "vo": "VO_D08_MINIES-CROSS.mp3",
+  "endcard": 9.05,
+  "end": 12.45,
+  "cover": 2.5
+ },
+ "day09-newyear-gifts-s6": {
+  "vo": "VO_D09_NEWYEAR-GIFTS.mp3",
+  "endcard": 8.6,
+  "end": 12.0,
+  "cover": 1.5
+ },
+ "day10-fusion-free-shipping-s3": {
+  "vo": "VO_D10_FUSION-SHIP.mp3",
+  "endcard": 9.3,
+  "end": 12.7,
+  "cover": 1.35
+ },
+ "day11-urban-pro-s5": {
+  "vo": "VO_D11_URBAN-PRO.mp3",
+  "endcard": 10.55,
+  "end": 13.95,
+  "cover": 2.05
+ },
+ "day12-beauty-s1": {
+  "vo": "VO_D12_BEAUTY.mp3",
+  "endcard": 9.05,
+  "end": 12.45,
+  "cover": 2.0
+ },
+ "day13-urban-cut-s2": {
+  "vo": "VO_D13_URBAN-CUT.mp3",
+  "endcard": 8.85,
+  "end": 12.25,
+  "cover": 1.0
+ },
+ "day14-next-term-s6": {
+  "vo": "VO_D14_NEXT-TERM.mp3",
+  "endcard": 10.5,
+  "end": 13.9,
+  "cover": 1.3
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "end": 13.7,
+ "watermark": [
+  0,
+  10.3
+ ],
+ "wipes": [],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.0,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/pocket-image.png",
+     "style": "left:240px;top:300px;width:600px;height:820px",
+     "in": 0,
+     "move": "slam",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "POCKET",
+     "style": "left:0;width:1080px;text-align:center;top:1180px;direction:rtl;color:#fff",
+     "in": 0.1,
+     "move": "whip",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "<bdi>359</bdi> جنيه",
+     "style": "left:50%;top:1360px;white-space:nowrap;background:#fff;color:#015482;padding:4px 40px 20px;border-radius:18px",
+     "in": 0.8,
+     "move": "slam",
+     "dur": 0.3,
+     "base": "translateX(-50%) rotate(-4deg)"
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 3.0,
+   "end": 5.7,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/pocket-hover.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "شنطة كروس صغيرة",
+     "style": "right:84px;top:1200px;white-space:nowrap;color:#fff",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "sub",
+     "html": "لموبايلك ومحفظتك",
+     "style": "right:84px;top:1345px;white-space:nowrap;color:#fff",
+     "in": 1.15,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 5.7,
+   "end": 7.7,
+   "push": [
+    1.04,
+    1.12
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/pocket-image.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "جيب رئيسي بسوستة",
+     "style": "right:84px;top:1200px;white-space:nowrap;color:#fff",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "sub",
+     "html": "وجيب ورا",
+     "style": "right:84px;top:1345px;white-space:nowrap;color:#fff",
+     "in": 1.2,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 7.7,
+   "end": 9.4,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/pocket-hover.png",
+     "style": "left:200px;top:300px;width:680px;height:860px",
+     "in": 0,
+     "move": "whip",
+     "dur": 0.35
+    },
+    {
+     "t": "txt",
+     "cls": "ar h2",
+     "html": "حزام مطبوع بيتظبط",
+     "style": "right:84px;top:1200px;white-space:nowrap;color:#fff",
+     "in": 0.05,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 9.4,
+   "end": 10.3,
+   "push": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "t": "txt",
+     "cls": "name",
+     "html": "4",
+     "style": "left:0;width:1080px;text-align:center;top:520px;font-size:380px;line-height:1;color:#fff",
+     "in": 0.05,
+     "move": "slam",
+     "dur": 0.3
+    },
+    {
+     "t": "txt",
+     "cls": "ar h1",
+     "html": "ألوان",
+     "style": "left:0;width:1080px;text-align:center;top:930px;direction:rtl;color:#fff",
+     "in": 0.3,
+     "move": "up",
+     "dur": 0.45
+    }
+   ],
+   "bg": "#015482"
+  },
+  {
+   "start": 10.3,
+   "end": 13.7,
+   "push": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "t": "img",
+     "src": "/home/user/maghraby995-maker/creator-video-studio/assets/brand/logo_tight.png",
+     "style": "left:216px;top:600px;width:648px",
+     "in": 0.1,
+     "move": "settle",
+     "dur": 0.6
+    },
+    {
+     "t": "txt",
+     "cls": "tag",
+     "html": "BUILT FOR MOTION.",
+     "style": "left:0;width:1080px;text-align:center;top:1090px;direction:rtl",
+     "in": 1.0,
+     "move": "fade",
+     "dur": 0.45
+    },
+    {
+     "t": "txt",
+     "cls": "",
+     "html": "<span class='cta' style='font-size:56px'>اطلبها من <bdi>zigzag-bags.com</bdi></span>",
+     "style": "left:0;width:1080px;text-align:center;top:1230px;direction:rtl",
+     "in": 0.5,
+     "move": "up",
+     "dur": 0.4
+    }
+   ]
+  }
+ ]
+}
