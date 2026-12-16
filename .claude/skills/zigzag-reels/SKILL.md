@@ -47,6 +47,7 @@ nobody opens them. So every reel gets a designed cover:
   the offer, brand blue ground or a strong product frame — never a mostly white frame.
 - Keep the key content inside the central 1080×1440 area (the 3:4 crop Instagram shows on the profile grid).
 - Set it on every Metricool post as `videoThumbnailUrl` (raw GitHub URL) for Instagram, Facebook and TikTok.
+- TikTok @royalvault4 is a Business account (owner confirmed 16/12), so the cover set via `videoThumbnailUrl` applies on TikTok too.
 - A frame of the reel where product + price are fully on screen is fine; text-only frames get a designed cover instead.
 
 ## Owner-approved offers (stated by the owner in chat, 15/12/2026)
