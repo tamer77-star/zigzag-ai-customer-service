@@ -36,3 +36,6 @@ Copied to `C:\media\ZIGZAG-MEDIA\2026-12-15\` on 2026-12-15; removed from GitHub
 | File | Type | Campaign | Status |
 |---|---|---|---|
 | ZIGZAG_IG_REEL_URBAN-CLASSIC_S2_VO_AR_1080x1920_v01_REVIEW.mp4 | Reel 15.8 s · 14-day plan day 1 (22/12) · style 2 · hook: question · VO Mamdoh · price 740 (site 16/12) · diagonal wipes · white + blue · CTA site | URBAN CLASSIC | REVIEW |
+
+Covers (16/12): `covers/ZIGZAG_COVER_*.jpg` set as thumbnails on all scheduled reels (CURLY, OFFER-FREE-SHIPPING, FUSION, LINEUP, BUILT-FOR-MOTION-B). Metricool post ids after the update: CURLY 470989263 / 470989324 · OFFER 470989423 / 470989497 · FUSION 470989607 / 470989694 · LINEUP 470989808 / 470989883 · B 470989991 / 470990047 (IG+FB / TikTok).
+Already published without a cover: BUILT-FOR-MOTION-A and DUAL-CROSS — covers ready in `covers/` for the owner to set in the Instagram app.
