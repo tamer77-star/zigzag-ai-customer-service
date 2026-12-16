@@ -49,6 +49,13 @@ the music bed + SFX, log every file in `marketing/media/MEDIA_LOG.md`.
 One offer per video. No countdown or «لفترة محدودة» unless the owner gives an end date. Re-check with the owner
 before each new campaign that both are still running.
 
+## Voice-over (owner's choice, 16/12/2026)
+
+Every new reel gets an Egyptian colloquial voice-over: ElevenLabs voice **Mamdoh** (`68MRVrnQAt8vLbu0FCzw`), model
+`eleven_v4`, `[excited]` tag at the start, one take. 25–35 words; product name or offer in the first sentence; numbers
+written as words («سبعمية وأربعين جنيه»). Time the scenes to the word timings the generation returns; music ducks
+under the voice, SFX stay light. Reels already published or scheduled before 16/12 keep their sound as is.
+
 ## Daily variety (no two days alike)
 
 Rotate on five axes and log them in `MEDIA_LOG.md`, so each new reel differs from the previous 3 on at least 3 axes:
